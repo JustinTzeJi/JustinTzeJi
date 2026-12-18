@@ -3,6 +3,6 @@
 </p>
 
 <p align="center">
-<a href="https://interests.justintzeji.com/now-playing.svg"><img src="https://interests.justintzeji.com/now-playing.svg" alt="What I'm listening to"></a>
+<a href="https://justintzeji.com/interests/explore/?tab=music"><img src="https://interests.justintzeji.com/now-playing.svg" alt="What I'm listening to"></a>
 </p>
 
